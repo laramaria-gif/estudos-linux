@@ -22,10 +22,6 @@ if [ -z "$PASTA" ] || [ ! -d "$PASTA" ]; then
 
 Verifica se o usuário informou uma pasta e se ela existe.
 
-- `-z`: verifica se a variável está vazia.
-- `-d`: verifica se o diretório existe.
-- `||`: representa OU.
-
 ### 3. Laço de repetição (for)
 
 Percorre os arquivos encontrados na pasta para identificar suas extensões.
